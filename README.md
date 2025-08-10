@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I am Vaibhav and welcome to my page.
+This is my tech life summarised in skills and projects.
+
+## projects:
+
+
+
+## skills:
